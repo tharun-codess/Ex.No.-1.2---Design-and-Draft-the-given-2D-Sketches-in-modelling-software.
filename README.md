@@ -36,7 +36,7 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
- <img width="1600" height="900" alt="Gemini_Generated_Image_ws2k87ws2k87ws2k" src="https://github.com/user-attachments/assets/22631740-a057-49cd-bd5a-3b06af4f2938" />
+
 
  
  
